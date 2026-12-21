@@ -1,1 +1,61 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DraftPane — App Support</title><style>body{margin:0;background:#10131c;color:#f3f5fb;font:16px/1.7 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:42px 24px}a{color:#9baaff}nav,footer{padding:22px;border-bottom:1px solid #30384b}nav{display:flex;gap:20px;justify-content:flex-end}h1{font-size:2.5rem}.card{background:#1b2130;border:1px solid #30384b;border-radius:14px;padding:20px}</style></head><body><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav><main><p>HELP &amp; CONTACT</p><h1>DraftPane App Support</h1><p>Thanks for using DraftPane, a 3D model viewer and converter for iOS. Contact us with app questions, bug reports, or file compatibility issues.</p><section class="card"><h2>Contact</h2><p>Email: <strong>boils_refrain_1o@icloud.com</strong></p></section><h2>When reporting an issue</h2><p>It helps to include:</p><ul><li>App version and iOS version</li><li>File format you were trying to open or convert</li><li>A short description of what happened</li><li>Steps to reproduce the issue, if possible</li></ul><p>Please don't send private or sensitive 3D files unless you're comfortable sharing them with support.</p><h2>File compatibility</h2><p>Some models may contain materials, textures, or features that aren't supported. If a file fails, tell us its format and describe the issue.</p><h2>Privacy</h2><p>Core viewing and conversion happen on-device; models aren't uploaded to developer-operated servers. Read the <a href="privacy.html">Privacy Policy</a>.</p><p><a href="index.html">Home</a></p></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DraftPane Support</title>
+<meta name="description" content="Help, answers and contact details for DraftPane.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="bar">
+  <a class="brand" href="index.html"><img src="icon.png" alt="" width="34" height="34">DraftPane</a>
+  <nav class="links" aria-label="Pages">
+    <a href="index.html">Home</a>
+    <a href="support.html" aria-current="page">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+<main>
+<p class="eyebrow">Support</p>
+<h1>We’re glad to help.</h1>
+<p class="lead">Questions, bugs and feature ideas are all welcome.</p>
+
+<section class="card">
+  <h2>Contact</h2>
+  <p>Email <a href="mailto:boils_refrain_1o@icloud.com">boils_refrain_1o@icloud.com</a>. I read every message.</p>
+  <a class="button" href="mailto:boils_refrain_1o@icloud.com?subject=DraftPane%20support">Email support</a>
+</section>
+
+<h2>When you write</h2>
+<p>It helps to include:</p>
+<ul>
+  <li>Your iPhone or iPad model and iOS version</li>
+  <li>The file format, and where it was exported from</li>
+  <li>What happened, and the steps to repeat it</li>
+</ul>
+<p>Please don’t send private or sensitive models unless you’re comfortable sharing them.</p>
+
+<h2>Common questions</h2>
+<div class="stack">
+<details><summary>Which files can I open?</summary><p>STEP (.step, .stp), 3MF, glTF and GLB, STL, OBJ, PLY, USD and USDZ. For SolidWorks or Onshape, export as STEP or 3MF to keep colors and units.</p></details>
+<details><summary>The model is the wrong size in AR.</summary><p>STEP, 3MF and glTF files store their units. STL, OBJ and PLY files don’t, so choose the units you exported in on the model’s card, then convert again.</p></details>
+<details><summary>The model is lying on its side.</summary><p>Set the up axis on the model’s card. Onshape and 3MF files are Z up, and SolidWorks defaults to Y up. You can also turn the part in Orientation and scale.</p></details>
+<details><summary>Some STEP faces couldn’t be converted.</summary><p>A few rare surface types aren’t supported yet. The rest of the model still converts, and the card says how many faces were skipped. Exporting the part as a solid body, or as 3MF or STL, usually avoids it.</p></details>
+<details><summary>AR doesn’t work.</summary><p>AR needs an iPhone or iPad that supports ARKit, and camera access. Check Settings, then DraftPane, then Camera. Object mode works without the camera.</p></details>
+<details><summary>A big file is slow or can’t be measured.</summary><p>Very detailed models take longer to convert, and above roughly a million triangles the viewer turns off measuring to stay responsive. Simplifying the model in your CAD program helps.</p></details>
+<details><summary>Where are my saved models?</summary><p>In the Library on the home screen. Settings lets you choose where the Library is stored, including iCloud Drive. Press and hold a model to remove it.</p></details>
+<details><summary>Does DraftPane need the internet?</summary><p>No. Converting and viewing work offline. Nothing is uploaded.</p></details>
+<details><summary>Which devices does it run on?</summary><p>iPhone and iPad with iOS 26 or later. The device flashlight is available only on iPhone. iPad uses the virtual light.</p></details>
+</div>
+
+<p class="meta">Read the <a href="privacy.html">Privacy Policy</a>.</p>
+</main>
+<footer>© 2026 DraftPane · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></footer>
+</div>
+</body>
+</html>
