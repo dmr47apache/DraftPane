@@ -6,6 +6,15 @@
 <title>DraftPane Support</title>
 <meta name="description" content="Help, answers and contact details for DraftPane.">
 <meta name="color-scheme" content="light dark">
+<meta name="apple-itunes-app" content="app-id=6850014919">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DraftPane">
+<meta property="og:title" content="DraftPane Support">
+<meta property="og:description" content="Help, answers and contact details for DraftPane.">
+<meta property="og:url" content="https://dmr47apache.github.io/DraftPane/support.html">
+<meta property="og:image" content="https://dmr47apache.github.io/DraftPane/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dmr47apache.github.io/DraftPane/support.html">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
@@ -16,6 +25,7 @@
   <a class="brand" href="index.html"><img src="icon.png" alt="" width="34" height="34">DraftPane</a>
   <nav class="links" aria-label="Pages">
     <a href="index.html">Home</a>
+    <a href="whats-new.html">What’s New</a>
     <a href="support.html" aria-current="page">Support</a>
     <a href="privacy.html">Privacy</a>
   </nav>
@@ -34,28 +44,48 @@
 <h2>When you write</h2>
 <p>It helps to include:</p>
 <ul>
-  <li>Your iPhone or iPad model and iOS version</li>
+  <li>Your iPhone or iPad model, iOS version and DraftPane version</li>
   <li>The file format, and where it was exported from</li>
   <li>What happened, and the steps to repeat it</li>
 </ul>
 <p>Please don’t send private or sensitive models unless you’re comfortable sharing them.</p>
 
-<h2>Common questions</h2>
+<h2>Opening and converting</h2>
 <div class="stack">
-<details><summary>Which files can I open?</summary><p>STEP (.step, .stp), 3MF, glTF and GLB, STL, OBJ, PLY, USD and USDZ. For SolidWorks or Onshape, export as STEP or 3MF to keep colors and units.</p></details>
-<details><summary>The model is the wrong size in AR.</summary><p>STEP, 3MF and glTF files store their units. STL, OBJ and PLY files don’t, so choose the units you exported in on the model’s card, then convert again.</p></details>
-<details><summary>The model is lying on its side.</summary><p>Set the up axis on the model’s card. Onshape and 3MF files are Z up, and SolidWorks defaults to Y up. You can also turn the part in Orientation and scale.</p></details>
+<details><summary>Which files can I open?</summary><p>STEP (.step, .stp), 3MF, glTF and GLB, STL, OBJ, PLY, USD and USDZ. For SOLIDWORKS or Onshape, export as STEP or 3MF to keep colors and units.</p></details>
+<details><summary>The model is the wrong size.</summary><p>STEP, 3MF and glTF files store their units. STL, OBJ and PLY files don’t, so choose the units you exported in on the model’s card, then convert again.</p></details>
+<details><summary>The model is lying on its side.</summary><p>Set the up axis on the model’s card. Onshape and 3MF files are Z up, and SOLIDWORKS defaults to Y up. You can also turn the part there.</p></details>
 <details><summary>Some STEP faces couldn’t be converted.</summary><p>A few rare surface types aren’t supported yet. The rest of the model still converts, and the card says how many faces were skipped. Exporting the part as a solid body, or as 3MF or STL, usually avoids it.</p></details>
-<details><summary>AR doesn’t work.</summary><p>AR needs an iPhone or iPad that supports ARKit, and camera access. Check Settings, then DraftPane, then Camera. Object mode works without the camera.</p></details>
-<details><summary>A big file is slow or can’t be measured.</summary><p>Very detailed models take longer to convert, and above roughly a million triangles the viewer turns off measuring to stay responsive. Simplifying the model in your CAD program helps.</p></details>
-<details><summary>Where are my saved models?</summary><p>In the Library on the home screen. Settings lets you choose where the Library is stored, including iCloud Drive. Press and hold a model to remove it.</p></details>
-<details><summary>Does DraftPane need the internet?</summary><p>No. Converting and viewing work offline. Nothing is uploaded.</p></details>
-<details><summary>Which devices does it run on?</summary><p>iPhone and iPad with iOS 26 or later. The device flashlight is available only on iPhone. iPad uses the virtual light.</p></details>
+<details><summary>A big file is slow.</summary><p>Very detailed models take longer. Keep the app open while it converts, or simplify the model in your CAD program.</p></details>
+</div>
+
+<h2>Viewing and measuring</h2>
+<div class="stack">
+<details><summary>AR doesn’t work.</summary><p>AR needs an iPhone or iPad that supports ARKit, and camera access. Check Settings, then Apps, DraftPane, and Camera. Object mode works without the camera.</p></details>
+<details><summary>How exact are the measurements?</summary><p>Distances come from the model and not from the camera, so they don’t depend on the room. Round shapes are made of many small flat faces, so a measurement on a curve can be off by a tiny amount. Where a model stands in the room is less exact, because that depends on what the camera sees.</p></details>
+<details><summary>I can’t measure a model.</summary><p>Above about a million triangles, measuring depends on how much memory your device has free. Close other apps, or simplify the model in your CAD program.</p></details>
+<details><summary>How do I see my printer’s bed?</summary><p>Choose your printer in DraftPane’s Settings, under Print bed. If it isn’t listed, enter its size.</p></details>
+<details><summary>Can I change the buttons in the viewer?</summary><p>Yes. Open the … menu in the viewer and choose Customize Controls.</p></details>
+</div>
+
+<h2>Your Library</h2>
+<div class="stack">
+<details><summary>Where are my saved models?</summary><p>In the Library on the home screen. Settings lets you choose where it’s stored, including iCloud Drive. To delete a model, open its … menu and choose Remove.</p></details>
+</div>
+
+<h2>About the app</h2>
+<div class="stack">
+<details><summary>Does DraftPane need the internet?</summary><p>No. Converting and viewing work offline, and nothing is uploaded.</p></details>
+<details><summary>Which devices does it run on?</summary><p>iPhone and iPad with iOS 26 or iPadOS 26 and later. The device flashlight is only available on iPhone. iPad uses the virtual light.</p></details>
+<details><summary>Is there a subscription?</summary><p>No. You buy DraftPane once, and there’s nothing else to pay for in the app.</p></details>
 </div>
 
 <p class="meta">Read the <a href="privacy.html">Privacy Policy</a>.</p>
 </main>
-<footer>© 2026 DraftPane · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></footer>
+<footer>
+<p>© 2026 DraftPane · <a href="open-step-files.html">Open STEP files</a> · <a href="support.html" aria-current="page">Support</a> · <a href="privacy.html">Privacy</a></p>
+<p>Apple, iPhone, iPad and App Store are trademarks of Apple Inc. SOLIDWORKS is a trademark of Dassault Systèmes, and Onshape is a trademark of PTC Inc. DraftPane isn’t affiliated with them or with any printer brand.</p>
+</footer>
 </div>
 </body>
 </html>
